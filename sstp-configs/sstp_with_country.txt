@@ -1,158 +1,167 @@
-Brazil | vpn384848414.opengw.net:443
-Bulgaria | vpn935230707.opengw.net:1817
-Bulgaria | vpn935230707.opengw.net:443
-Denmark | eanoan-network.opengw.net:443
-Denmark | eanoan-network.opengw.net:615
-Germany | vpn407569303.opengw.net:443
-India | vpn336679180.opengw.net:443
-Ireland | vpn936124788.opengw.net:443
+France | snmarron.opengw.net:443
+France | snmarron.opengw.net:992
+Germany | vpn460445488.opengw.net:443
+Italy | vpn540158113.opengw.net:1407
+Italy | vpn540158113.opengw.net:443
+Japan | 2i6.opengw.net:443
 Japan | laud.opengw.net:443
 Japan | opengw.opengw.net:443
-Japan | public-vpn-100.opengw.net:443
-Japan | public-vpn-117.opengw.net:443
-Japan | public-vpn-118.opengw.net:443
-Japan | public-vpn-123.opengw.net:443
-Japan | public-vpn-145.opengw.net:443
-Japan | public-vpn-153.opengw.net:443
+Japan | public-vpn-109.opengw.net:443
+Japan | public-vpn-130.opengw.net:443
+Japan | public-vpn-162.opengw.net:443
 Japan | public-vpn-198.opengw.net:443
-Japan | public-vpn-202.opengw.net:443
+Japan | public-vpn-205.opengw.net:443
 Japan | public-vpn-206.opengw.net:443
-Japan | public-vpn-223.opengw.net:443
-Japan | public-vpn-228.opengw.net:443
 Japan | public-vpn-239.opengw.net:443
 Japan | public-vpn-251.opengw.net:443
-Japan | public-vpn-257.opengw.net:443
-Japan | public-vpn-41.opengw.net:443
-Japan | public-vpn-44.opengw.net:443
-Japan | public-vpn-52.opengw.net:443
-Japan | public-vpn-68.opengw.net:443
-Japan | public-vpn-71.opengw.net:443
-Japan | public-vpn-74.opengw.net:443
-Japan | public-vpn-90.opengw.net:443
-Japan | vpn110472687.opengw.net:443
-Japan | vpn143803283.opengw.net:1291
-Japan | vpn143803283.opengw.net:443
-Japan | vpn176878445.opengw.net:1393
-Japan | vpn176878445.opengw.net:443
-Japan | vpn212323217.opengw.net:1247
-Japan | vpn212323217.opengw.net:443
-Japan | vpn229614890.opengw.net:1974
-Japan | vpn229614890.opengw.net:443
-Japan | vpn335297952.opengw.net:443
-Japan | vpn385879754.opengw.net:1263
-Japan | vpn385879754.opengw.net:443
-Japan | vpn398717146.opengw.net:1289
-Japan | vpn398717146.opengw.net:443
+Japan | public-vpn-39.opengw.net:443
+Japan | public-vpn-61.opengw.net:443
+Japan | public-vpn-79.opengw.net:443
+Japan | vpn132242664.opengw.net:1614
+Japan | vpn132242664.opengw.net:443
+Japan | vpn149232523.opengw.net:1270
+Japan | vpn149232523.opengw.net:443
+Japan | vpn215888696.opengw.net:1342
+Japan | vpn215888696.opengw.net:443
+Japan | vpn221983504.opengw.net:1299
+Japan | vpn221983504.opengw.net:443
+Japan | vpn224554782.opengw.net:443
+Japan | vpn238509487.opengw.net:443
+Japan | vpn291007099.opengw.net:1522
+Japan | vpn291007099.opengw.net:443
+Japan | vpn301970058.opengw.net:1314
+Japan | vpn301970058.opengw.net:443
+Japan | vpn331862092.opengw.net:1609
+Japan | vpn331862092.opengw.net:443
+Japan | vpn336873355.opengw.net:443
 Japan | vpn435394266.opengw.net:1495
 Japan | vpn435394266.opengw.net:443
-Japan | vpn444184251.opengw.net:1460
-Japan | vpn444184251.opengw.net:443
-Japan | vpn467945545.opengw.net:1526
-Japan | vpn467945545.opengw.net:443
-Japan | vpn469699740.opengw.net:1702
-Japan | vpn469699740.opengw.net:443
-Japan | vpn472873111.opengw.net:1567
-Japan | vpn472873111.opengw.net:443
-Japan | vpn482888807.opengw.net:443
-Japan | vpn524865191.opengw.net:443
-Japan | vpn745027002.opengw.net:443
-Japan | vpn746169971.opengw.net:443
-Japan | vpn749046926.opengw.net:1997
-Japan | vpn749046926.opengw.net:443
-Japan | vpn763362921.opengw.net:1677
-Japan | vpn763362921.opengw.net:443
-Japan | vpn821567141.opengw.net:1575
-Japan | vpn821567141.opengw.net:443
-Japan | vpn839240895.opengw.net:443
-Japan | vpn938522983.opengw.net:1822
-Japan | vpn938522983.opengw.net:443
-Japan | vpn972078579.opengw.net:1346
-Japan | vpn972078579.opengw.net:443
-Japan | vpn981288372.opengw.net:1925
-Japan | vpn981288372.opengw.net:443
-Myanmar | vpn527953664.opengw.net:443
-Russia | vpn211986165.opengw.net:443
-Russia | vpn306441626.opengw.net:1695
-Russia | vpn306441626.opengw.net:443
-Russia | vpn348515445.opengw.net:1909
-Russia | vpn348515445.opengw.net:443
-Russia | vpn689600419.opengw.net:1456
-Russia | vpn689600419.opengw.net:443
-Russia | vpn753108762.opengw.net:1847
-Russia | vpn753108762.opengw.net:443
-Russia | vpn811012363.opengw.net:443
-Russia | vpn966342211.opengw.net:443
-South Korea | vpn122709402.opengw.net:443
-South Korea | vpn122709402.opengw.net:995
-South Korea | vpn132362590.opengw.net:1343
-South Korea | vpn132362590.opengw.net:443
-South Korea | vpn148097017.opengw.net:1664
-South Korea | vpn148097017.opengw.net:443
-South Korea | vpn154861873.opengw.net:443
-South Korea | vpn154861873.opengw.net:995
-South Korea | vpn157404181.opengw.net:1829
-South Korea | vpn157404181.opengw.net:443
-South Korea | vpn165114965.opengw.net:1202
-South Korea | vpn165114965.opengw.net:443
-South Korea | vpn170975793.opengw.net:443
-South Korea | vpn170975793.opengw.net:995
-South Korea | vpn176820588.opengw.net:443
-South Korea | vpn176820588.opengw.net:995
-South Korea | vpn212709884.opengw.net:1496
-South Korea | vpn212709884.opengw.net:443
-South Korea | vpn285635605.opengw.net:443
-South Korea | vpn285635605.opengw.net:995
-South Korea | vpn289683841.opengw.net:443
-South Korea | vpn289683841.opengw.net:995
-South Korea | vpn368704878.opengw.net:1511
-South Korea | vpn368704878.opengw.net:443
+Japan | vpn442456913.opengw.net:1453
+Japan | vpn442456913.opengw.net:443
+Japan | vpn498864111.opengw.net:443
+Japan | vpn530669447.opengw.net:443
+Japan | vpn530669447.opengw.net:9008
+Japan | vpn571931610.opengw.net:1909
+Japan | vpn571931610.opengw.net:443
+Japan | vpn591932658.opengw.net:1484
+Japan | vpn591932658.opengw.net:443
+Japan | vpn595249968.opengw.net:443
+Japan | vpn602823874.opengw.net:1994
+Japan | vpn602823874.opengw.net:443
+Japan | vpn619413714.opengw.net:1737
+Japan | vpn619413714.opengw.net:443
+Japan | vpn620928611.opengw.net:1642
+Japan | vpn620928611.opengw.net:443
+Japan | vpn705687526.opengw.net:1932
+Japan | vpn705687526.opengw.net:443
+Japan | vpn760147126.opengw.net:1502
+Japan | vpn760147126.opengw.net:443
+Japan | vpn893437202.opengw.net:1292
+Japan | vpn893437202.opengw.net:443
+Japan | vpn944102078.opengw.net:443
+Japan | vpn981581483.opengw.net:443
+Japan | vpn987172410.opengw.net:1415
+Japan | vpn987172410.opengw.net:443
+Japan | vpn99990120.opengw.net:443
+Peru | vpn767161620.opengw.net:443
+Russia | vpn158443453.opengw.net:1555
+Russia | vpn158443453.opengw.net:443
+Russia | vpn241773470.opengw.net:1961
+Russia | vpn241773470.opengw.net:443
+Russia | vpn245166473.opengw.net:443
+Russia | vpn451203988.opengw.net:443
+Russia | vpn514904224.opengw.net:1997
+Russia | vpn514904224.opengw.net:443
+Russia | vpn629086734.opengw.net:1885
+Russia | vpn629086734.opengw.net:443
+Russia | vpn634420161.opengw.net:1519
+Russia | vpn634420161.opengw.net:443
+Russia | vpn638396087.opengw.net:1583
+Russia | vpn638396087.opengw.net:443
+Russia | vpn782471270.opengw.net:1871
+Russia | vpn782471270.opengw.net:443
+Russia | vpn973607520.opengw.net:1579
+Russia | vpn973607520.opengw.net:443
+South Korea | vpn114864120.opengw.net:1837
+South Korea | vpn114864120.opengw.net:443
+South Korea | vpn119511272.opengw.net:443
+South Korea | vpn119511272.opengw.net:995
+South Korea | vpn184908966.opengw.net:443
+South Korea | vpn184908966.opengw.net:995
+South Korea | vpn189305209.opengw.net:1550
+South Korea | vpn189305209.opengw.net:443
+South Korea | vpn251678351.opengw.net:443
+South Korea | vpn251678351.opengw.net:995
+South Korea | vpn273004266.opengw.net:443
+South Korea | vpn273004266.opengw.net:995
+South Korea | vpn301436682.opengw.net:443
+South Korea | vpn301436682.opengw.net:995
+South Korea | vpn320759395.opengw.net:1226
+South Korea | vpn320759395.opengw.net:443
+South Korea | vpn328997474.opengw.net:443
+South Korea | vpn328997474.opengw.net:995
+South Korea | vpn330281238.opengw.net:443
+South Korea | vpn330281238.opengw.net:995
+South Korea | vpn343390108.opengw.net:1195
+South Korea | vpn343390108.opengw.net:443
+South Korea | vpn344759112.opengw.net:1727
+South Korea | vpn344759112.opengw.net:443
+South Korea | vpn373296245.opengw.net:1766
+South Korea | vpn373296245.opengw.net:443
+South Korea | vpn394246060.opengw.net:443
+South Korea | vpn394246060.opengw.net:995
+South Korea | vpn403790020.opengw.net:1833
+South Korea | vpn403790020.opengw.net:443
 South Korea | vpn408435278.opengw.net:1418
 South Korea | vpn408435278.opengw.net:443
-South Korea | vpn459624604.opengw.net:443
-South Korea | vpn459624604.opengw.net:995
-South Korea | vpn576751056.opengw.net:443
-South Korea | vpn592973926.opengw.net:1562
-South Korea | vpn592973926.opengw.net:443
-South Korea | vpn605829850.opengw.net:1909
-South Korea | vpn605829850.opengw.net:443
-South Korea | vpn639167704.opengw.net:1733
-South Korea | vpn639167704.opengw.net:443
-South Korea | vpn661874774.opengw.net:443
-South Korea | vpn661874774.opengw.net:995
-South Korea | vpn666991704.opengw.net:1578
-South Korea | vpn666991704.opengw.net:443
-South Korea | vpn703603871.opengw.net:1272
-South Korea | vpn703603871.opengw.net:443
-South Korea | vpn741932819.opengw.net:1239
-South Korea | vpn741932819.opengw.net:443
-South Korea | vpn760508152.opengw.net:1253
-South Korea | vpn760508152.opengw.net:443
-South Korea | vpn813440287.opengw.net:1604
-South Korea | vpn813440287.opengw.net:443
-South Korea | vpn867139527.opengw.net:443
-South Korea | vpn867139527.opengw.net:995
-South Korea | vpn883356300.opengw.net:443
-South Korea | vpn883356300.opengw.net:995
-South Korea | vpn906340167.opengw.net:1701
-South Korea | vpn906340167.opengw.net:443
-South Korea | vpn917497474.opengw.net:1535
-South Korea | vpn917497474.opengw.net:443
-South Korea | vpn951194492.opengw.net:443
-South Korea | vpn951194492.opengw.net:995
-Ukraine | vpn976750078.opengw.net:443
-United States | vpn543835186.opengw.net:1448
-United States | vpn543835186.opengw.net:443
-United States | vpn650462492.opengw.net:1884
-United States | vpn650462492.opengw.net:443
+South Korea | vpn430997116.opengw.net:1476
+South Korea | vpn430997116.opengw.net:443
+South Korea | vpn449615132.opengw.net:1618
+South Korea | vpn449615132.opengw.net:443
+South Korea | vpn510026355.opengw.net:1356
+South Korea | vpn510026355.opengw.net:443
+South Korea | vpn525530565.opengw.net:1282
+South Korea | vpn525530565.opengw.net:443
+South Korea | vpn540395112.opengw.net:443
+South Korea | vpn540395112.opengw.net:995
+South Korea | vpn607550686.opengw.net:1495
+South Korea | vpn607550686.opengw.net:443
+South Korea | vpn611057015.opengw.net:443
+South Korea | vpn654109265.opengw.net:443
+South Korea | vpn654109265.opengw.net:995
+South Korea | vpn694415775.opengw.net:443
+South Korea | vpn694415775.opengw.net:995
+South Korea | vpn716109838.opengw.net:443
+South Korea | vpn716109838.opengw.net:995
+South Korea | vpn768203346.opengw.net:443
+South Korea | vpn810486248.opengw.net:443
+South Korea | vpn810486248.opengw.net:995
+South Korea | vpn869853663.opengw.net:1296
+South Korea | vpn869853663.opengw.net:443
+South Korea | vpn898274948.opengw.net:443
+South Korea | vpn898274948.opengw.net:995
+South Korea | vpn905080157.opengw.net:1979
+South Korea | vpn905080157.opengw.net:443
+South Korea | vpn917723222.opengw.net:443
+South Korea | vpn917723222.opengw.net:995
+South Korea | vpn939092521.opengw.net:443
+South Korea | vpn939092521.opengw.net:995
+South Korea | vpn953140495.opengw.net:443
+South Korea | vpn953140495.opengw.net:995
+South Korea | vpn957218909.opengw.net:1814
+South Korea | vpn957218909.opengw.net:443
+Thailand | vpn338735594.opengw.net:443
+Thailand | vpn381919350.opengw.net:443
+Thailand | vpn623441656.opengw.net:443
+Thailand | vpn638849417.opengw.net:443
+Thailand | vpn639649094.opengw.net:443
+Thailand | vpn701215762.opengw.net:1469
+Thailand | vpn701215762.opengw.net:443
+Ukraine | vpn469223383.opengw.net:1925
+Ukraine | vpn469223383.opengw.net:443
+Ukraine | vpn599690811.opengw.net:1275
+Ukraine | vpn599690811.opengw.net:443
+United States | vpn802410318.opengw.net:1194
 United States | vpn802410318.opengw.net:443
-Vietnam | vpn178239969.opengw.net:1634
-Vietnam | vpn178239969.opengw.net:443
-Vietnam | vpn279190265.opengw.net:1901
-Vietnam | vpn279190265.opengw.net:443
-Vietnam | vpn297288507.opengw.net:443
-Vietnam | vpn354406831.opengw.net:1783
-Vietnam | vpn354406831.opengw.net:443
-Vietnam | vpn560167748.opengw.net:1432
-Vietnam | vpn560167748.opengw.net:443
-Vietnam | vpn743566583.opengw.net:1775
-Vietnam | vpn743566583.opengw.net:443
+Vietnam | vpn370986181.opengw.net:1528
+Vietnam | vpn370986181.opengw.net:443
