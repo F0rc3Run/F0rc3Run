@@ -1,40 +1,35 @@
 ```json
 {
-  "last_updated_utc": "2026-12-09 02:59:16",
-  "total_servers": 388,
-  "avg_latency_ms": 283,
+  "last_updated_utc": "2026-12-09 19:32:36",
+  "total_servers": 358,
+  "avg_latency_ms": 352,
   "protocols": {
-    "shadowsocks": 302,
+    "shadowsocks": 267,
     "vless": 2,
-    "vmess": 84
+    "vmess": 89
   },
   "countries": {
-    "Albania": 3,
     "Austria": 6,
-    "Bahrain": 1,
-    "Brazil": 4,
-    "Canada": 13,
+    "Brazil": 3,
+    "Canada": 7,
     "Finland": 4,
-    "France": 19,
+    "France": 15,
     "Germany": 60,
     "Hong Kong": 4,
     "India": 1,
     "Italy": 12,
     "Japan": 60,
-    "Malaysia": 1,
-    "Poland": 2,
-    "Romania": 1,
-    "Singapore": 11,
+    "Netherlands": 1,
+    "Singapore": 8,
     "South Africa": 2,
-    "South Korea": 3,
+    "South Korea": 4,
     "Spain": 2,
-    "Sweden": 4,
-    "Switzerland": 7,
-    "The Netherlands": 60,
-    "Türkiye": 2,
-    "United Kingdom": 16,
+    "Sweden": 5,
+    "Switzerland": 6,
+    "The Netherlands": 59,
+    "United Kingdom": 10,
     "United States": 60,
-    "Unknown": 30
+    "Unknown": 29
   }
 }
 ```
