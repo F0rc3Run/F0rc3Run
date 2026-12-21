@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="Logo/logo.png" alt="F0rc3Run Logo" width="150"/>
+  <img src="Logo/logo.png" alt="F0rc3Run Logo" width="250"/>
 </p>
-
-<h1 align="center">⚡ F0rc3Run</h1>
 
 <p align="center">
   <b>Free • Tested • Auto-Updated VPN Servers</b>
