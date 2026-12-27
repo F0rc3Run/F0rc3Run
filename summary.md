@@ -1,6 +1,6 @@
 ```json
 {
-  "last_updated_utc": "2026-12-27 12:12:50",
+  "last_updated_utc": "2026-12-27 21:38:07",
   "total_servers": 0,
   "avg_latency_ms": 0,
   "protocols": {},
